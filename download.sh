@@ -9,7 +9,7 @@ mkdir -p weights
 # Check if a model name was provided
 if [ -z "$1" ]; then
     echo "Usage: $0 <model_name>"
-    echo "Example: $0 yolov5l"
+    echo "Example: $0 yolov5s_face"
     exit 1
 fi
 
